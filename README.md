@@ -30,8 +30,9 @@ Busco minha **primeira oportunidade na área de desenovlvimento**, onde eu possa
 
 ## 📚 Atualmente estudando
 
-- 🌱 Spring Boot (APIs REST, JPA, segurança)  
+- 🌱 Spring Boot 
 - 🌱 Boas práticas de desenvolvimento Back-end  
+- 🌱 Testes Unitários
 - 🌱 Entendimento das estruturas 
 
 ---
@@ -92,7 +93,8 @@ Busco minha **primeira oportunidade na área de desenovlvimento**, onde eu possa
 
 ## ⚙️ Tecnologias & Ferramentas
 
-<table border="0" cellspacing="0" cellpadding="0"><tr>
+<table border="0" cellspacing="0" cellpadding="0">
+<tr>
   <td><img alt="Salles-IntelliJ" height="45" width="55" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/intellij/intellij-original.svg"></td>
   <td><img alt="Salles-VSCode" height="45" width="55" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg"></td>
   <td><img alt="Salles-VisualStudio" height="45" width="55" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/visualstudio/visualstudio-plain.svg"></td>
@@ -101,7 +103,10 @@ Busco minha **primeira oportunidade na área de desenovlvimento**, onde eu possa
   <td><img alt="Salles-Swagger" height="45" width="55" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swagger/swagger-original.svg"></td>
   <td><img alt="Salles-Spring" height="45" width="55" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg"></td>
   <td><img alt="Salles-MySQL" height="45" width="55" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg"></td>
-</tr></table>
+<td>
+  <img alt="Miro" height="45" width="45" src="https://cdn.simpleicons.org/miro/FFDD33">
+</td>
+</table>
 
 ---
 
