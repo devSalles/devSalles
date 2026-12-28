@@ -110,6 +110,14 @@ Busco minha **primeira oportunidade na área de desenovlvimento**, onde eu possa
 
 ---
 
+## 🐍 Contribuições no GitHub
+
+<div align="center">
+  <img src="https://github.com/devSalles/devSalles/blob/output/github-contribution-grid-snake.svg" alt="Snake animation" />
+</div>
+
+---
+
 ## 📫 Contato
 
 - 📧 Email: sallesbernardo89@gmail.com  
