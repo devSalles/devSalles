@@ -22,8 +22,9 @@ Busco minha **primeira oportunidade como desenvolvedor**, onde eu possa:
 - 🔹 Desenvolvimento de APIs REST  
 - 🔹 Integração com banco de dados  
 - 🔹 Versionamento com Git  
-- 🔹 Arquitetura em camadas  
-- 🔹 Uso de DTOs e boas práticas  
+- 🔹 Arquitetura em camadas
+- 🔹 Testes Unitários com JUnit e JaCoCo
+- 🔹 Uso de DTOs e boas práticas
 
 ---
 
@@ -44,20 +45,24 @@ Busco minha **primeira oportunidade como desenvolvedor**, onde eu possa:
 - Integração com práticas modernas de desenvolvimento   
 - Projeto com visão de solução real para ambientes de produção  
 
-🔹 **Desafio Magalu**  
-- Desafio técnico de vaga  
-- teste unitários
-- persistência de dados
+🔹 **RateioJUnit**
+- API backend para gerenciamento e divisão de despesas entre participantes
+- Implementação de regras de negócio para cálculo e distribuição de valores utilizando **BigDecimal**
+- Controle de estados do rateio: **CRIADA, FINALIZADA e CANCELADA**
+- Testes unitários com **JUnit 5 e Mockito**
+- Cobertura de testes de 100% na camada Service com **JaCoCo**
+
+🔹 **Leilão Online JUnit**
+- API backend para gerenciamento de leilões online
+- Funcionalidades de cadastro e gerenciamento de usuários, itens e lances
+- Implementação de regras de negócio e validações para operações de leilão
+- Testes automatizados com **JUnit 5 e Mockito**
+- Desenvolvimento com **Java e Spring Boot**, aplicando boas práticas de arquitetura em camadas
 
 🔹 **Administração de Condomínio**  
 - Sistema para gestão de moradores, unidades e controle administrativo  
 - Funcionalidades de cadastro, organização e gerenciamento de dados  
 - Aplicação estruturada com foco em boas práticas e organização em camadas  
-
-🔹 **Gestão Veicular**  
-- Sistema para controle de veículos, status e operações relacionadas  
-- Implementação de regras de negócio para gerenciamento de disponibilidade e uso  
-- Foco em modelagem de entidades e lógica de domínio aplicada  
 
 ---
 
@@ -103,7 +108,7 @@ Busco minha **primeira oportunidade como desenvolvedor**, onde eu possa:
 ## 📫 Contato
 
 - 📧 Email: sallesbernardo89@gmail.com  
-- 💼 LinkedIn: www.linkedin.com/in/bernardo-salles-b9a903252  
+- 💼 LinkedIn: www.linkedin.com/in/bernardo-salles 
 
 ---
 
