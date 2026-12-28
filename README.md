@@ -9,7 +9,7 @@ Atualmente, estou aprofundando meus conhecimentos em **Java e Spring Boot**, com
 
 ## 🚀 Objetivo
 
-Busco minha **primeira oportunidade como desenvolvedor**, onde eu possa:
+Busco minha **primeira oportunidade na área de desenovlvimento**, onde eu possa:
 - Aplicar meus conhecimentos na prática  
 - Aprender com profissionais experientes  
 - Contribuir no desenvolvimento de soluções reais  
