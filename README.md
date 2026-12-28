@@ -18,13 +18,13 @@ Busco minha **primeira oportunidade como desenvolvedor**, onde eu possa:
 
 ## 🧠 Conhecimentos Técnicos
 
-- 🔹 Programação Orientada a Objetos (POO)  
-- 🔹 Desenvolvimento de APIs REST  
-- 🔹 Integração com banco de dados  
-- 🔹 Versionamento com Git  
-- 🔹 Arquitetura em camadas
-- 🔹 Testes Unitários com JUnit e JaCoCo
-- 🔹 Uso de DTOs e boas práticas
+🔹 Programação Orientada a Objetos (POO)  
+🔹 Desenvolvimento de APIs REST  
+🔹 Integração com banco de dados  
+🔹 Versionamento com Git  
+🔹 Arquitetura em camadas
+🔹 Testes Unitários com JUnit e JaCoCo
+🔹 Uso de DTOs e boas práticas
 
 ---
 
