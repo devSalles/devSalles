@@ -1,6 +1,6 @@
 <div align="center">
  
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:6DB33F&height=200&section=header&text=Bernardo%20Salles&fontSize=52&fontColor=ffffff&fontAlignY=35&desc=Desenvolvedor%20Back-end%20em%20forma%C3%A7%C3%A3o&descSize=18&descAlignY=56" alt="Bernardo Salles, desenvolvedor back-end em formação">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:6DB33F&height=200&section=header&text=Bernardo%20Salles&fontSize=52&fontColor=ffffff&fontAlignY=35&desc=Desenvolvedor%20Back-end%20em%20forma%C3%A7%C3%A3o&descSize=18&descAlignY=56" alt="Bernardo Salles, desenvolvedor back-end">
  
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=6DB33F&center=true&vCenter=true&width=600&lines=Java+%2B+Spring+Boot;APIs+REST+e+arquitetura+em+camadas;Testes+com+JUnit+5+e+Mockito" alt="Java + Spring Boot, APIs REST, arquitetura em camadas e testes com JUnit 5 e Mockito">
  
