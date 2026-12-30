@@ -1,6 +1,6 @@
 <div align="center">
  
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:6DB33F&height=200&section=header&text=Bernardo%20Salles&fontSize=52&fontColor=ffffff&fontAlignY=35&desc=Desenvolvedor%20Back-end%20em%20forma%C3%A7%C3%A3o&descSize=18&descAlignY=56" alt="Bernardo Salles, desenvolvedor back-end">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:6DB33F&height=200&section=header&text=Bernardo%20Salles&fontSize=52&fontColor=ffffff&fontAlignY=35&desc=Desenvolvedor%20Back-end&descSize=18&descAlignY=56" alt="Bernardo Salles, desenvolvedor back-end">
  
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=6DB33F&center=true&vCenter=true&width=600&lines=Java+%2B+Spring+Boot;APIs+REST+e+arquitetura+em+camadas;Testes+com+JUnit+5+e+Mockito" alt="Java + Spring Boot, APIs REST, arquitetura em camadas e testes com JUnit 5 e Mockito">
  
@@ -54,6 +54,16 @@ Estudante de **Engenharia de Software**, com foco em **Java, Spring Boot e desen
 <table>
 <tr>
 <td width="50%" valign="top">
+<h3>☁️ NewStack (TCC)</h3>
+<p>Projeto acadêmico com foco em conceitos de desenvolvimento de aplicações escaláveis e modernas.</p>
+<ul>
+<li>Arquitetura voltada à escalabilidade e performance</li>
+<li>Automação de processos de desenvolvimento</li>
+<li>Conceitos de Cloud Computing e CI/CD</li>
+<li>Práticas de DevOps e arquitetura de software</li>
+</ul>
+</td>
+<td width="50%" valign="top">
 <h3>💸 RateioJUnit</h3>
 <p>API Back-end para gerenciamento e divisão de despesas entre participantes.</p>
 <ul>
@@ -64,6 +74,8 @@ Estudante de **Engenharia de Software**, com foco em **Java, Spring Boot e desen
 </ul>
 <p><code>Java</code> <code>Spring Boot</code> <code>JUnit 5</code> <code>Mockito</code> <code>JaCoCo</code></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <h3>🔨 Leilão Online JUnit</h3>
 <p>API Back-end para gerenciamento de leilões online.</p>
@@ -76,8 +88,6 @@ Estudante de **Engenharia de Software**, com foco em **Java, Spring Boot e desen
 </ul>
 <p><code>Java</code> <code>Spring Boot</code> <code>JUnit 5</code> <code>Mockito</code></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <h3>🏢 Administração de Condomínio</h3>
 <p>Sistema para gerenciamento de moradores, unidades e informações administrativas.</p>
@@ -86,16 +96,6 @@ Estudante de **Engenharia de Software**, com foco em **Java, Spring Boot e desen
 <li>Gerenciamento de informações do condomínio</li>
 <li>Estruturação da aplicação em camadas</li>
 <li>Aplicação de boas práticas de desenvolvimento</li>
-</ul>
-</td>
-<td width="50%" valign="top">
-<h3>☁️ NewStack (TCC)</h3>
-<p>Projeto acadêmico com foco em conceitos de desenvolvimento de aplicações escaláveis e modernas.</p>
-<ul>
-<li>Arquitetura voltada à escalabilidade e performance</li>
-<li>Automação de processos de desenvolvimento</li>
-<li>Conceitos de Cloud Computing e CI/CD</li>
-<li>Práticas de DevOps e arquitetura de software</li>
 </ul>
 </td>
 </tr>
@@ -132,4 +132,3 @@ Estudante de **Engenharia de Software**, com foco em **Java, Spring Boot e desen
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6DB33F,100:0d1117&height=100&section=footer" alt="">
  
 </div>
- 
